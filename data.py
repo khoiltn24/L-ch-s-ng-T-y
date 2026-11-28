@@ -12,14 +12,16 @@ HISTORY_DB = {
                 {
                     "heading": "Bối cảnh & Nguyên nhân hình thành",
                     "content": "Bắt nguồn từ thành bang Florence (Ý) nhờ sự giàu có từ thương mại và sự bảo trợ của gia tộc Medici. Sự sụp đổ của Constantinople (1453) cũng đưa nhiều học giả Hy Lạp mang theo các văn bản cổ đại sang Ý.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/800px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?width=800",
+                    "wiki_fallback": "Trường học Athens",
                     "caption": "Trường học Athens (1509–1511) của danh họa Raphael, biểu tượng của tri thức Phục Hưng.",
                     "source": "Wikimedia Commons / Bảo tàng Vatican"
                 },
                 {
                     "heading": "Đột phá Khoa học & Khám phá",
                     "content": "Thuyết nhật tâm của Nicolaus Copernicus, kính thiên văn của Galileo Galilei và máy in của Johannes Gutenberg đã làm thay đổi hoàn toàn nhận thức của nhân loại.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Galileo_Galilei_by_Justus_Sustermans.jpg/600px-Galileo_Galilei_by_Justus_Sustermans.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galileo_Galilei_by_Justus_Sustermans.jpg?width=600",
+                    "wiki_fallback": "Galileo Galilei",
                     "caption": "Chân dung nhà thiên văn học Galileo Galilei.",
                     "source": "Wikimedia Commons / Bảo tàng Uffizi"
                 }
@@ -29,13 +31,14 @@ HISTORY_DB = {
             "title": "Cách mạng Công nghiệp lần thứ nhất",
             "wiki_query": "Cách mạng công nghiệp",
             "period": "1760 – 1840",
-            "quote": "“Tôi bán ở đây thứ mà cả thế giới đều khao khát: Năng lượng.” — Matthew Boulton (cộng sự của James Watt)",
+            "quote": "“Tôi bán ở đây thứ mà cả thế giới đều khao khát: Năng lượng.” — Matthew Boulton",
             "summary": "Quá trình chuyển đổi từ sản xuất thủ công sang sản xuất cơ khí hóa sử dụng năng lượng hơi nước và than đá, khởi nguồn từ Vương quốc Anh.",
             "sections": [
                 {
                     "heading": "Động cơ hơi nước & Cơ khí hóa",
                     "content": "Việc cải tiến máy hơi nước của James Watt năm 1776 đã giải phóng sức lao động, thúc đẩy ngành dệt may, luyện kim và khai thác than phát triển vượt bậc.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Maquina_vapor_Watt_ETSIIM.jpg/800px-Maquina_vapor_Watt_ETSIIM.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maquina_vapor_Watt_ETSIIM.jpg?width=800",
+                    "wiki_fallback": "Động cơ hơi nước Watt",
                     "caption": "Động cơ hơi nước của James Watt.",
                     "source": "Wikimedia Commons"
                 }
@@ -53,14 +56,16 @@ HISTORY_DB = {
                 {
                     "heading": "Kiến trúc & Quyền lực",
                     "content": "La Mã nổi tiếng với hệ thống luật pháp (Luật 12 Bảng), mạng lưới đường sá nối liền đế chế, cầu dẫn nước Aqueduct và kiến trúc mái vòm vĩ đại.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/800px-Colosseo_2020.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseo_2020.jpg?width=800",
+                    "wiki_fallback": "Đấu trường La Mã",
                     "caption": "Đấu trường La Mã (Colosseum) tại Rome, Ý.",
                     "source": "Wikimedia Commons"
                 },
                 {
                     "heading": "Lãnh thổ cực thịnh",
                     "content": "Dưới thời Hoàng đế Trajan (năm 117 SCN), Đế quốc La Mã trải dài từ Scotland đến vùng Lưỡng Hà, bao trùm hơn 5 triệu km².",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Roman_Empire_Trajan_117AD.png/800px-Roman_Empire_Trajan_117AD.png",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman_Empire_Trajan_117AD.png?width=800",
+                    "wiki_fallback": "Đế quốc La Mã",
                     "caption": "Bản đồ lãnh thổ Đế quốc La Mã thời cực thịnh (năm 117 SCN).",
                     "source": "Wikimedia Commons"
                 }
@@ -76,7 +81,8 @@ HISTORY_DB = {
                 {
                     "heading": "Văn hiến & Giáo dục",
                     "content": "Năm 1070, vua Lý Thánh Tông cho lập Văn Miếu; năm 1076 lập Quốc Tử Giám – trường đại học đầu tiên của Việt Nam.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Khue_Van_Cac_-_Van_Mieu_-_Hanoi.jpg/800px-Khue_Van_Cac_-_Van_Mieu_-_Hanoi.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khue_Van_Cac_-_Van_Mieu_-_Hanoi.jpg?width=800",
+                    "wiki_fallback": "Văn Miếu - Quốc Tử Giám",
                     "caption": "Khuê Văn Các tại Văn Miếu - Quốc Tử Giám, Hà Nội.",
                     "source": "Wikimedia Commons"
                 }
@@ -102,14 +108,16 @@ HISTORY_DB = {
                 {
                     "heading": "Chiến thắng lịch sử ngày 07/05/1954",
                     "content": "Sau 56 ngày đêm đào hào vây lấn, quân đội Việt Nam tổng công kích, bắt sống tướng De Castries và toàn bộ Bộ tham mưu tập đoàn cứ điểm.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Victory_in_Battle_of_Dien_Bien_Phu.jpg/800px-Victory_in_Battle_of_Dien_Bien_Phu.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victory_in_Battle_of_Dien_Bien_Phu.jpg?width=800",
+                    "wiki_fallback": "Chiến dịch Điện Biên Phủ",
                     "caption": "Quân đội Nhân dân Việt Nam phất cờ 'Quyết chiến Quyết thắng' trên nóc hầm De Castries.",
                     "source": "Wikimedia Commons / Bảo tàng Lịch sử Quân sự Việt Nam"
                 },
                 {
                     "heading": "Hỏa lực pháo binh & Vũ khí",
                     "content": "Kỳ tích kéo pháo lựu 105mm bằng sức người qua dốc cao vào hầm pháo kiên cố tạo nên yếu tố bất ngờ quyết định.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/105mm_howitzer_M2A1_Dien_Bien_Phu.jpg/800px-105mm_howitzer_M2A1_Dien_Bien_Phu.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/105mm_howitzer_M2A1_Dien_Bien_Phu.jpg?width=800",
+                    "wiki_fallback": "Lựu pháo M101 105 mm",
                     "caption": "Khẩu lựu pháo 105mm từng tham chiến tại Điện Biên Phủ.",
                     "source": "Wikimedia Commons"
                 }
@@ -133,14 +141,16 @@ HISTORY_DB = {
                 {
                     "heading": "Cuộc đổ bộ Normandy (D-Day)",
                     "content": "Ngày 06/06/1944, hơn 156.000 quân Đồng Minh đổ bộ lên bờ biển Normandy (Pháp), mở mặt trận thứ hai giải phóng Tây Âu.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg/800px-Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Into_the_Jaws_of_Death_23-0455M_edit.jpg?width=800",
+                    "wiki_fallback": "Trận Normandy",
                     "caption": "Binh sĩ Đồng Minh đổ bộ lên bãi biển Omaha, Normandy ngày 06/06/1944.",
                     "source": "US Coast Guard / Wikimedia Commons"
                 },
                 {
                     "heading": "Vũ khí thiết giáp chủ lực",
                     "content": "Xe tăng T-34 của Liên Xô được đánh giá là một trong những thiết kế xe tăng hiệu quả và có tầm ảnh hưởng nhất Thế chiến II.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/T-34-85_tank_at_the_Kubinka_Tank_Museum.jpg/800px-T-34-85_tank_at_the_Kubinka_Tank_Museum.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/T-34-85_tank_at_the_Kubinka_Tank_Museum.jpg?width=800",
+                    "wiki_fallback": "T-34",
                     "caption": "Xe tăng T-34-85 của Hồng quân Liên Xô.",
                     "source": "Wikimedia Commons"
                 }
@@ -158,7 +168,8 @@ HISTORY_DB = {
                 {
                     "heading": "Thiên tài quân sự & Tư tưởng nhân văn",
                     "content": "Ông là tác giả của 'Hịch tướng sĩ' khơi dậy lòng yêu nước và 'Binh thư yếu lược'. Chiến thắng trên sông Bạch Đằng năm 1288 của ông là một kiệt tác nghệ thuật quân sự.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/T%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_Tr%E1%BA%A7n_H%C6%B0ng_%C4%90%E1%BA%A1o_t%E1%BA%A1i_Nam_%C4%90%E1%BB%8Bnh.jpg/600px-T%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_Tr%E1%BA%A7n_H%C6%B0ng_%C4%90%E1%BA%A1o_t%E1%BA%A1i_Nam_%C4%90%E1%BB%8Bnh.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/T%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_Tr%E1%BA%A7n_H%C6%B0ng_%C4%90%E1%BA%A1o_t%E1%BA%A1i_Nam_%C4%90%E1%BB%8Bnh.jpg?width=600",
+                    "wiki_fallback": "Trần Hưng Đạo",
                     "caption": "Tượng đài Quốc công Tiết chế Hưng Đạo Đại Vương tại Nam Định.",
                     "source": "Wikimedia Commons"
                 }
@@ -174,7 +185,8 @@ HISTORY_DB = {
                 {
                     "heading": "Chân dung & Di sản",
                     "content": "Ông để lại những kiệt tác như Mona Lisa, Bữa ăn tối cuối cùng cùng hàng nghìn trang ghi chép phác thảo máy bay, xe tăng, giải phẫu cơ thể người.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Francesco_Melzi_-_Portrait_of_Leonardo.png/600px-Francesco_Melzi_-_Portrait_of_Leonardo.png",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_Melzi_-_Portrait_of_Leonardo.png?width=600",
+                    "wiki_fallback": "Leonardo da Vinci",
                     "caption": "Chân dung Leonardo da Vinci do học trò Francesco Melzi vẽ.",
                     "source": "Wikimedia Commons / Royal Collection"
                 }
@@ -192,14 +204,16 @@ HISTORY_DB = {
                 {
                     "heading": "Chiến binh & Giáp trụ Yoroi",
                     "content": "Giáp Samurai (O-yoroi hoặc Gusoku) được ghép từ hàng trăm mảnh sắt và da sơn mài buộc bằng dây lụa màu, vừa chống chém tốt vừa linh hoạt khi cưỡi ngựa. Mũ sắt Kabuto thường gắn sừng (Kuwagata) để thị uy.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Samurai_with_sword.jpg/600px-Samurai_with_sword.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samurai_with_sword.jpg?width=600",
+                    "wiki_fallback": "Samurai",
                     "caption": "Chiến binh Samurai mặc giáp trụ đầy đủ (ảnh tư liệu thế kỷ XIX).",
                     "source": "Felice Beato / Wikimedia Commons"
                 },
                 {
                     "heading": "Trang bị vũ khí: Bộ đôi kiếm Daisho (Katana & Wakizashi)",
                     "content": "Chỉ tầng lớp Samurai mới được đeo bộ đôi kiếm Daisho: kiếm dài Katana (lưỡi cong một mặt, rèn từ thép Tamahagane siêu bén) để chiến đấu ngoài trời và kiếm ngắn Wakizashi để cận chiến trong nhà.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Katana_and_wakizashi_koshirae.jpg/800px-Katana_and_wakizashi_koshirae.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Katana_and_wakizashi_koshirae.jpg?width=800",
+                    "wiki_fallback": "Katana",
                     "caption": "Bộ đôi kiếm Katana (dài) và Wakizashi (ngắn) của Samurai.",
                     "source": "Wikimedia Commons / Bảo tàng Quốc gia Tokyo"
                 }
@@ -215,14 +229,16 @@ HISTORY_DB = {
                 {
                     "heading": "Chiến binh & Mũ đồng Corinthian",
                     "content": "Chiến binh Spartan mặc áo giáp ngực bằng đồng (hoặc giáp vải lanh Linothorax), đội mũ đồng Corinthian che kín mặt chỉ chừa khe mắt và mũi, khoác áo choàng đỏ đặc trưng để che vết máu.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Leonidas_statue_at_Thermopylae.jpg/600px-Leonidas_statue_at_Thermopylae.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonidas_statue_at_Thermopylae.jpg?width=600",
+                    "wiki_fallback": "Leonidas I",
                     "caption": "Tượng vua Leonidas I của Sparta đội mũ Corinthian tại đèo Thermopylae.",
                     "source": "Wikimedia Commons"
                 },
                 {
                     "heading": "Trang bị vũ khí: Khiên Aspis, Giáo Dory & Kiếm Xiphos",
                     "content": "Vũ khí quan trọng nhất là chiếc khiên tròn bằng gỗ bọc đồng Aspis (đường kính ~1m, nặng 7-8kg) dùng để khóa chặt đội hình Phalanx, kết hợp giáo dài Dory (2.5m) và kiếm ngắn hai lưỡi Xiphos.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Corinthian_helmet_Denda_Staatliche_Antikensammlungen_4330.jpg/600px-Corinthian_helmet_Denda_Staatliche_Antikensammlungen_4330.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Corinthian_helmet_Denda_Staatliche_Antikensammlungen_4330.jpg?width=600",
+                    "wiki_fallback": "Hoplite",
                     "caption": "Mũ chiến binh bằng đồng kiểu Corinthian cổ đại (khoảng năm 500 TCN).",
                     "source": "Wikimedia Commons / Staatliche Antikensammlungen"
                 }
@@ -238,7 +254,8 @@ HISTORY_DB = {
                 {
                     "heading": "Giáp tấm toàn thân (Plate Armor) & Vũ khí",
                     "content": "Trang bị bộ giáp thép tấm (Plate Armor) nặng 20–25kg được khớp nối tinh xảo giúp chống tên và đao kiếm; vũ khí gồm trường thương kỵ binh (Lance), kiếm dài hai tay (Longsword) và khiên huy hiệu.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Maximilian_armour_Z_16_01.jpg/600px-Maximilian_armour_Z_16_01.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maximilian_armour_Z_16_01.jpg?width=600",
+                    "wiki_fallback": "Hiệp sĩ",
                     "caption": "Bộ giáp tấm thép (Plate Armor) của hiệp sĩ châu Âu đầu thế kỷ XVI.",
                     "source": "Wikimedia Commons / Bảo tàng Kunsthistorisches, Vienna"
                 }
@@ -256,7 +273,8 @@ HISTORY_DB = {
                 {
                     "heading": "Tác phẩm & Nghệ thuật biểu cảm",
                     "content": "Bức tranh miêu tả bầu trời đêm cuộn xoáy đầy năng lượng với vầng trăng khuyết vàng rực, những vì sao sáng và cây hoàng đàn vươn cao như ngọn lửa nối liền đất và trời.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/800px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=800",
+                    "wiki_fallback": "Đêm đầy sao",
                     "caption": "Kiệt tác The Starry Night (1889) hiện trưng bày tại Bảo tàng MoMA, New York.",
                     "source": "Google Art Project / Wikimedia Commons"
                 }
@@ -272,7 +290,8 @@ HISTORY_DB = {
                 {
                     "heading": "Tác giả & Khải hoàn ca (Ode to Joy)",
                     "content": "Chương IV của bản giao hưởng lần đầu tiên đưa giọng hát hợp xướng vào dàn nhạc giao hưởng cổ điển, phổ nhạc từ bài thơ 'Ode to Joy' của Friedrich Schiller – ngày nay là Quốc ca của Liên minh Châu Âu.",
-                    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Beethoven.jpg/600px-Beethoven.jpg",
+                    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven.jpg?width=600",
+                    "wiki_fallback": "Ludwig van Beethoven",
                     "caption": "Chân dung nhà soạn nhạc thiên tài Ludwig van Beethoven (1820).",
                     "source": "Joseph Karl Stieler / Wikimedia Commons"
                 }
